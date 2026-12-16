@@ -1,6 +1,6 @@
 <!--
   Profile README for github.com/alldfind
-  Put the chibi image at: assets/furina-chibi.png
+  Put the chibi image at the repository root: furina-chibi.png
   Generated cards are written to: assets/ by .github/workflows/profile-cards.yml
   Contribution snake is published to the output branch by .github/workflows/snake.yml
 -->
@@ -22,7 +22,7 @@
 
 <br />
 
-<img align="right" src="./assets/furina-chibi.png" width="185" alt="Furina chibi illustration" />
+<img align="right" src="./furina-chibi.png" width="185" alt="Furina chibi illustration" />
 
 ## About Me
 
