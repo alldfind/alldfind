@@ -25,7 +25,7 @@
 
 ## About Me
 
-<img align="right" width="165" src="./furina-chibi.png" alt="Furina Chibi" />
+<img align="right" width="165" src="./furina-chibi2.png" alt="Furina Chibi" />
 
 Hi, I'm **Aldy Firmansyah** — a web development enthusiast who enjoys learning by building projects and experimenting with new technologies.
 
