@@ -24,14 +24,30 @@
 
 <img align="right" src="./furina-chibi2.png" width="180" alt="Furina chibi illustration" />
 
+
 ## About Me
 
-Hi, I'm **Aldy Firmansyah** — a web development enthusiast who enjoys learning by building projects and experimenting with new technologies.
+<table border="0" width="100%">
+  <tr>
+    <td width="75%" valign="top">
+      <p>
+        Hi, I'm <b>Aldy Firmansyah</b> — a web development enthusiast who enjoys learning by building projects and experimenting with new technologies.
+      </p>
+      <ul>
+        <li>Interested in <b>web development</b> and interactive user interfaces.</li>
+        <li>Exploring both <b>frontend and backend</b> development.</li>
+        <li>Currently working with <b>JavaScript, React, Laravel, PHP, and Supabase</b>.</li>
+        <li>I enjoy turning ideas into useful, functional web projects.</li>
+      </ul>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <img src="./furina-chibi.png" width="150" alt="Furina Chibi"/>
+    </td>
+  </tr>
+</table>
 
-- Interested in **web development** and interactive user interfaces.
-- Exploring both **frontend and backend** development.
-- Currently working with **JavaScript, React, Laravel, PHP, and Supabase**.
-- I enjoy turning ideas into useful, functional web projects.
+---
+
 
 <br clear="right" />
 
