@@ -22,7 +22,7 @@
 
 <br />
 
-<img align="right" src="./furina-chibi.png" width="185" alt="Furina chibi illustration" />
+<img align="right" src="./furina-chibi2.png" width="180" alt="Furina chibi illustration" />
 
 ## About Me
 
