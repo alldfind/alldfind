@@ -22,7 +22,6 @@
 
 <br />
 
-<img align="right" src="./furina-chibi2.png" width="180" alt="Furina chibi illustration" />
 
 
 ## About Me
@@ -41,7 +40,7 @@
       </ul>
     </td>
     <td width="25%" align="center" valign="top">
-      <img src="./furina-chibi.png" width="150" alt="Furina Chibi"/>
+      <img src="./furina-chibi2.png" width="150" alt="Furina Chibi"/>
     </td>
   </tr>
 </table>
