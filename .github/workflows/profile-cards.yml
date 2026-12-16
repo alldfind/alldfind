@@ -1,1 +1,29 @@
+name: Update profile cards
 
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+  push:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v7
+
+      - name: Generate profile cards
+        uses: seijikohara/profile-cards-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: alldfind
+          cards: overview,lifetime,composition,languages
+          output-dir: assets
+          themes: light,dark
+          palette: blue
+          language-limit: 8
+          commit: true
