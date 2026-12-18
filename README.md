@@ -1,25 +1,19 @@
 <!--
   README Profil GitHub untuk github.com/alldfind
-  - Letakkan gambar chibi di root repositori: furina-chibi2.png
+  - Satu-satunya file gambar lokal: furina-chibi2.png (letakkan di root repositori)
   - Kartu statistik di folder assets/ dibuat oleh .github/workflows/profile-cards.yml
   - Animasi Snake dipublikasikan ke branch output oleh .github/workflows/snake.yml
-  - Animasi lain berasal dari layanan SVG eksternal (capsule-render, typing-svg, activity-graph, dll.)
+  - Selain itu hanya memakai badge/ikon/teks animasi dari layanan SVG, tanpa file gambar tambahan
 -->
 
-<div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:6D28D9,100:06B6D4&height=210&section=header&text=Aldy%20Firmansyah&fontSize=46&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=Web%20Developer%20%7C%20Frontend%20%26%20Backend&descSize=17&descAlignY=58"
-    width="100%"
-    alt="Banner profil Aldy Firmansyah"
-  />
-</div>
+<h1 align="center">Aldy Firmansyah</h1>
 
-<div align="center">
+<p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&repeat=true&width=680&height=40&lines=Halo%2C+saya+Aldy+Firmansyah+%F0%9F%91%8B;Membangun+antarmuka+web+yang+interaktif;Frontend%3A+React+%7C+Tailwind+CSS+%7C+Vite;Backend%3A+Laravel+%7C+PHP+%7C+MySQL;Terus+belajar+melalui+setiap+proyek"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&repeat=true&width=680&height=40&lines=Web+Developer+%7C+Frontend+%26+Backend;Membangun+antarmuka+web+yang+interaktif;Frontend%3A+React+%7C+Tailwind+CSS+%7C+Vite;Backend%3A+Laravel+%7C+PHP+%7C+MySQL;Terus+belajar+melalui+setiap+proyek"
     alt="Teks perkenalan animasi"
   />
-</div>
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=alldfind&label=Profile+Views&color=6D28D9&style=for-the-badge" alt="Jumlah kunjungan profil" />
@@ -101,10 +95,6 @@ Saya **Aldy Firmansyah**, web developer yang fokus membuat aplikasi web yang fun
   <img src="https://streak-stats.demolab.com?user=alldfind&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=06B6D4&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=8B949E&stroke=30363D&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Streak kontribusi GitHub" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=alldfind&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trofi GitHub" />
-</p>
-
 <details>
   <summary><strong>Riwayat kontribusi per tahun</strong></summary>
   <br />
@@ -133,12 +123,6 @@ Saya **Aldy Firmansyah**, web developer yang fokus membuat aplikasi web yang fun
 </details>
 
 ---
-
-## Grafik Aktivitas
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alldfind&bg_color=0D1117&color=A78BFA&line=06B6D4&point=FFFFFF&area_color=6D28D9&area=true&hide_border=true&radius=8&custom_title=Kontribusi%2030%20Hari%20Terakhir" alt="Grafik aktivitas kontribusi GitHub" width="100%" />
-</p>
 
 ## Animasi Kontribusi
 
@@ -173,18 +157,18 @@ Saya **Aldy Firmansyah**, web developer yang fokus membuat aplikasi web yang fun
 
 - Kartu statistik dibuat ulang secara otomatis dengan GitHub Actions
 - Animasi Snake diperbarui setiap hari dan dipublikasikan ke branch `output`
-- Banner, teks pengetikan, dan grafik aktivitas dimuat sebagai gambar SVG dari layanan eksternal
+- Teks pengetikan, badge, dan streak dimuat sebagai gambar SVG dari layanan eksternal
 
 </details>
 
 ---
 
-<div align="center">
+<p align="center">
   <sub>Terima kasih sudah berkunjung. Silakan jelajahi repositori saya, dan jangan ragu untuk berdiskusi atau berkolaborasi.</sub>
-  <br /><br />
+</p>
+
+<p align="center">
   <a href="https://github.com/alldfind">
     <img src="https://img.shields.io/badge/GitHub-alldfind-0D1117?style=for-the-badge&logo=github&logoColor=A78BFA" alt="Kunjungi GitHub alldfind" />
   </a>
-  <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,55:6D28D9,100:0D1117&height=110&section=footer&animation=twinkling" width="100%" alt="Dekorasi footer" />
-</div>
+</p>
