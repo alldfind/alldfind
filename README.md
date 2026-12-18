@@ -1,140 +1,137 @@
-<!--
-  Profile README for github.com/alldfind
-  Put the chibi image at the repository root: furina-chibi.png
-  Generated cards are written to: assets/ by .github/workflows/profile-cards.yml
-  Contribution snake is published to the output branch by .github/workflows/snake.yml
+ <!--
+  README Profil GitHub untuk github.com/alldfind
+  Letakkan gambar chibi di root repositori: furina-chibi2.png
+  Kartu statistik dibuat otomatis di folder assets/ oleh .github/workflows/profile-cards.yml
+  Animasi kontribusi Snake dipublikasikan ke branch output oleh .github/workflows/snake.yml
 -->
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:102A43,50:1E6091,100:55BCEB&height=190&section=header&text=Aldy%20Firmansyah&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Web%20Development%20%7C%20Learning%20by%20Building&descSize=16&descAlignY=58"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:102A43,50:1E6091,100:55BCEB&height=190&section=header&text=Aldy%20Firmansyah&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Web%20Development%20%7C%20Belajar%20Melalui%20Proyek&descSize=16&descAlignY=58"
     width="100%"
-    alt="Aldy Firmansyah profile banner"
+    alt="Banner profil Aldy Firmansyah"
   />
 </div>
 
 <div align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1100&color=55BCEB&center=true&vCenter=true&width=620&lines=Building+web+experiences;Exploring+frontend+and+backend+development;Learning+something+new+with+every+project"
-    alt="Animated introduction"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1100&color=55BCEB&center=true&vCenter=true&width=620&lines=Membangun+pengalaman+web;Mengeksplorasi+frontend+dan+backend;Terus+belajar+melalui+setiap+proyek"
+    alt="Perkenalan animasi"
   />
 </div>
 
 <br />
 
-
-## About Me
+## Tentang Saya
 
 <img align="right" width="165" src="./furina-chibi2.png" alt="Furina Chibi" />
 
-Hi, I'm **Aldy Firmansyah** — a web development enthusiast who enjoys learning by building projects and experimenting with new technologies.
+Halo, saya **Aldy Firmansyah** — seorang penggemar pengembangan web yang senang belajar melalui pembuatan proyek dan bereksperimen dengan berbagai teknologi baru.
 
-- Interested in **web development** and interactive user interfaces.
-- Exploring both **frontend and backend** development.
-- Currently working with **JavaScript, React, Laravel, PHP, and Supabase**.
-- I enjoy turning ideas into useful, functional web projects.
-
-
+- Tertarik pada **pengembangan web** dan antarmuka pengguna yang interaktif.
+- Mengeksplorasi pengembangan **frontend maupun backend**.
+- Saat ini menggunakan **JavaScript, React, Laravel, PHP, dan Supabase**.
+- Senang mengubah ide menjadi proyek web yang fungsional dan bermanfaat.
 
 <br clear="right" />
 
 ---
 
-## Tech Stack
+## Teknologi dan Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,php,laravel,mysql,supabase&perline=5" alt="Technologies and tools" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,php,laravel,mysql,supabase&perline=5" alt="Teknologi dan tools yang digunakan" />
 </p>
 
 ---
 
-## GitHub Overview
+## Statistik GitHub
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg" />
-    <img src="./assets/overview.light.svg" alt="GitHub profile overview statistics" width="100%" />
+    <img src="./assets/overview.light.svg" alt="Ringkasan statistik profil GitHub" width="100%" />
   </picture>
 </p>
 
 <details>
-  <summary><strong>Contribution history — yearly view</strong></summary>
+  <summary><strong>Riwayat Kontribusi — Tampilan Tahunan</strong></summary>
   <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/lifetime.dark.svg" />
-    <img src="./assets/lifetime.light.svg" alt="GitHub contribution history by year" width="100%" />
+    <img src="./assets/lifetime.light.svg" alt="Riwayat kontribusi GitHub berdasarkan tahun" width="100%" />
   </picture>
   <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/composition.dark.svg" />
-    <img src="./assets/composition.light.svg" alt="GitHub contribution types by year" width="100%" />
+    <img src="./assets/composition.light.svg" alt="Komposisi jenis kontribusi GitHub berdasarkan tahun" width="100%" />
   </picture>
   <br />
-  <sub>These cards are generated automatically from the contribution history available to GitHub. They are not manually estimated totals.</sub>
+  <sub>Kartu statistik ini dibuat secara otomatis berdasarkan riwayat kontribusi yang tersedia di GitHub, bukan berdasarkan perkiraan manual.</sub>
 </details>
 
 <details>
-  <summary><strong>Most-used languages</strong></summary>
+  <summary><strong>Bahasa Pemrograman yang Paling Sering Digunakan</strong></summary>
   <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg" />
-    <img src="./assets/languages.light.svg" alt="Programming languages across public repositories" width="100%" />
+    <img src="./assets/languages.light.svg" alt="Distribusi bahasa pemrograman pada repositori publik" width="100%" />
   </picture>
   <br />
-  <sub>Language distribution is based on code size in public repositories; it does not represent a proficiency ranking.</sub>
+  <sub>Distribusi bahasa pemrograman dihitung berdasarkan ukuran kode pada repositori publik, bukan berdasarkan tingkat kemahiran.</sub>
 </details>
 
 ---
 
-## Contribution Activity
+## Aktivitas Kontribusi
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alldfind/alldfind/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/alldfind/alldfind/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution graph snake" width="100%" />
+    <img src="https://raw.githubusercontent.com/alldfind/alldfind/output/github-contribution-grid-snake.svg" alt="Animasi Snake dari grafik kontribusi GitHub" width="100%" />
   </picture>
 </p>
 
 ---
 
-## Featured Project
+## Proyek Unggulan
 
 ### [Portofolio](https://github.com/alldfind/Portofolio-)
 
-My personal portfolio repository, built with **JavaScript**. It is the main project currently featured on my GitHub profile.
+Repositori portofolio pribadi yang dikembangkan menggunakan **JavaScript**. Proyek ini menjadi salah satu proyek utama yang ditampilkan pada profil GitHub saya.
 
-[View repository](https://github.com/alldfind/Portofolio-)
+[ Lihat Repositori](https://github.com/alldfind/Portofolio-)
 
 ---
 
-## More About This Profile
+## Informasi Lainnya
 
 <details>
-  <summary><strong>What am I learning?</strong></summary>
+  <summary><strong>Apa yang Sedang Saya Pelajari?</strong></summary>
   <br />
-  - Building responsive interfaces with React and modern CSS.
-  - Improving JavaScript fundamentals and frontend development practices.
-  - Exploring backend workflows with Laravel, PHP, and Supabase.
-  - Learning to connect applications with databases and APIs.
+  - Membangun antarmuka responsif menggunakan React dan CSS modern.
+  - Memperdalam dasar-dasar JavaScript dan praktik pengembangan frontend.
+  - Mengeksplorasi pengembangan backend menggunakan Laravel, PHP, dan Supabase.
+  - Mempelajari integrasi aplikasi dengan database dan API.
 </details>
 
 <details>
-  <summary><strong>How are the stats and animations updated?</strong></summary>
+  <summary><strong>Bagaimana Statistik dan Animasi Diperbarui?</strong></summary>
   <br />
-  - Profile statistic cards are regenerated by GitHub Actions.
-  - The yearly contribution cards show the available contribution history, including the 2024, 2025, and 2026 rows when those years are present in the account history.
-  - The contribution snake is regenerated daily and published to the `output` branch.
-  - The animated banner and typing text are served as SVG images.
+  - Kartu statistik profil dibuat ulang secara otomatis menggunakan GitHub Actions.
+  - Kartu kontribusi tahunan menampilkan riwayat kontribusi yang tersedia, termasuk tahun 2024, 2025, dan 2026 apabila sudah tercatat pada akun.
+  - Animasi Snake diperbarui setiap hari dan dipublikasikan ke branch `output`.
+  - Banner animasi dan teks perkenalan ditampilkan menggunakan gambar SVG.
 </details>
 
 ---
 
 <div align="center">
-  <sub>Thanks for stopping by. Feel free to explore my repositories.</sub>
+  <sub>Terima kasih telah mengunjungi profil saya. Jangan ragu untuk menjelajahi berbagai repositori yang tersedia!</sub>
   <br /><br />
   <a href="https://github.com/alldfind">
-    <img src="https://img.shields.io/badge/GitHub-alldfind-17324D?style=for-the-badge&logo=github&logoColor=white" alt="Visit alldfind on GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-alldfind-17324D?style=for-the-badge&logo=github&logoColor=white" alt="Kunjungi GitHub alldfind" />
   </a>
   <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:55BCEB,50:1E6091,100:102A43&height=95&section=footer" width="100%" alt="Blue wave footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:55BCEB,50:1E6091,100:102A43&height=95&section=footer" width="100%" alt="Dekorasi gelombang biru" />
 </div>
