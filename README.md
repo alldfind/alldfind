@@ -1,10 +1,3 @@
-<!--
-  README Profil GitHub untuk github.com/alldfind
-  - Satu-satunya file gambar lokal: furina-chibi2.png (letakkan di root repositori)
-  - Kartu statistik di folder assets/ dibuat oleh .github/workflows/profile-cards.yml
-  - Animasi Snake dipublikasikan ke branch output oleh .github/workflows/snake.yml
-  - Selain itu hanya memakai badge/ikon/teks animasi dari layanan SVG, tanpa file gambar tambahan
--->
 
 <h1 align="center">Aldy Firmansyah</h1>
 
